@@ -1,2 +1,5 @@
 # Mi_primer_codigo
-repositorio para ver lo que es el primer codigo hecho con dart
+Repositorio para ver lo que es el primer codigo hecho con Dart.
+
+A sample command-line application with an entrypoint in `bin/`, library code
+in `lib/`, and example unit test in `test/`.

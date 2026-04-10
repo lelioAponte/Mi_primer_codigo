@@ -1,0 +1,129 @@
+Prerequisitos
+#
+Antes de empezar, yo me aseguro de tener:
+
+- El SDK de Dart instalado.
+- Leida la descripcion general de Dart (si soy nuevo en Dart).
+
+Tareas
+#
+Voy a crear el clasico Hello World en Dart para comenzar mi proyecto.
+
+Tarea 1: Confirmo mi configuracion de Dart
+#
+Primero, verifico que Dart este listo para funcionar en mi sistema.
+
+1) Abro una terminal (o simbolo del sistema).
+
+2) Ejecuto este comando para ver la version del SDK:
+
+	dart --version
+
+3) Debo ver algo similar a esto (los numeros pueden variar):
+
+	Dart SDK version: 3.9.2 (stable) (Wed Aug 27 03:49:40 2025 -0700) on "linux_x64"
+
+Si me sale un error tipo "comando no encontrado", voy a la guia de instalacion de Dart y lo configuro.
+
+Tarea 2: Creo un nuevo proyecto Dart
+#
+Ahora creo mi primera aplicacion de linea de comandos.
+
+1) En la misma terminal, creo una carpeta llamada dartpedia y entro en ella:
+
+	mkdir dartpedia
+	cd dartpedia
+
+2) Ejecuto:
+
+	dart create cli
+
+El comando dart create genera un proyecto Dart basico llamado "cli" y crea los archivos esenciales.
+
+Deberia ver algo asi, confirmando la creacion:
+
+	Creating cli using template console...
+
+	  .gitignore
+	  analysis_options.yaml
+	  CHANGELOG.md
+	  pubspec.yaml
+	  README.md
+	  bin/cli.dart
+	  lib/cli.dart
+	  test/cli_test.dart
+
+	Running pub get...                     1.2s
+	  Resolving dependencies...
+	  Downloading packages...
+	  Changed 49 dependencies!
+
+	Created project cli in cli! In order to get started, run the following commands:
+
+	  cd cli
+	  dart run
+
+Nota
+El comando dart create crea varios archivos. Por ahora no me preocupo por los detalles; los vere mas adelante.
+
+Tarea 3: Ejecuto mi primer programa Dart
+#
+Ahora pruebo el programa generado.
+
+1) Entro al directorio del proyecto:
+
+	cd cli
+
+2) Ejecuto la app:
+
+	dart run
+
+Esto le dice a Dart que ejecute mi programa.
+
+Deberia ver:
+
+	Building package executable...
+	Built cli:cli.
+	Hello world: 42!
+
+Listo, ya ejecute mi primer programa Dart.
+
+Tarea 4: Hago mi primer cambio de codigo
+#
+Ahora cambio el codigo que imprime Hello world: 42!.
+
+1) Abro el archivo bin/cli.dart en mi editor.
+
+El directorio bin/ es donde esta el codigo ejecutable. cli.dart es el punto de entrada.
+
+Dentro vere la funcion main. Todo programa Dart comienza en main.
+
+Mi bin/cli.dart se ve asi:
+
+bin/cli.dart
+import 'package:cli/cli.dart' as cli;
+
+void main(List<String> arguments) {
+  print('Hello world: ${cli.calculate()}!');
+}
+
+2) Simplifico la salida. Elimino la primera linea y cambio el print por un saludo sencillo:
+
+bin/cli.dart
+import 'package:cli/cli.dart' as cli; // Delete this entire line
+
+void main(List<String> arguments) {
+  print('Hello, Dart!'); // Change this line
+}
+
+3) Guardo el archivo y vuelvo a ejecutar:
+
+	dart run
+
+Ahora deberia ver:
+
+	Building package executable...
+	Built cli:cli.
+	Hello, Dart!
+
+Con esto ya modifique y volvi a ejecutar mi primer programa Dart.
